@@ -1,0 +1,101 @@
+Link Analysis Report
+
+Date: 03-07-2026
+
+==================================================
+
+1. Original File
+
+A file named original.txt was created successfully.
+
+Observation:
+The file contained sample text used for link analysis.
+
+==================================================
+
+2. Hard Link
+
+A hard link named hardlink.txt was created.
+
+Observation:
+The hard link shared the same inode number as the original file, indicating that both names referred to the same data on disk.
+
+==================================================
+
+3. Symbolic Link
+
+A symbolic link named symlink.txt was created.
+
+Observation:
+The symbolic link had a different inode number because it stores the path to the original file instead of the file data itself.
+
+==================================================
+
+4. Inode Comparison
+
+Original File:
+3659174697822311
+
+Hard Link:
+3659174697822311
+
+Symbolic Link:
+8444249301492848
+
+Observation:
+The original file and hard link shared the same inode number, while the symbolic link had a different inode number.
+
+==================================================
+
+5. Effect of Deleting the Original File
+
+Observation:
+After deleting the original file, the hard link continued to provide access to the file contents. On this Git Bash (Windows) environment, the symbolic link also remained accessible, although on a standard Linux system it normally becomes a broken link.
+
+==================================================
+
+6. Metadata
+
+The metadata was collected using the stat command.
+
+Observation:
+The metadata included inode number, permissions, file size, timestamps, ownership, and link count.
+
+==================================================
+
+Conclusion
+
+This experiment demonstrated the differences between hard links and symbolic links. Hard links share the same inode as the original file, while symbolic links have their own inode and point to the file path. The experiment also showed how link behavior can vary slightly in Git Bash on Windows compared to a native Linux environment.Link Analysis Report
+
+Date: 03-07-2026
+
+==================================================
+
+1. Original File
+
+An original file named original.txt was created successfully.
+
+Observation:
+The file contains sample text for link analysis.
+
+==================================================
+
+2. Hard Link
+
+A hard link named hardlink.txt was created.
+
+Observation:
+The hard link shares the same inode number as the original file because both reference the same data on the disk.
+
+==================================================
+
+3. Symbolic Link
+
+A symbolic link named symlink.txt was created.
+
+Observation:
+The symbolic link has a different inode number because it stores the path to the original file instead of sharing the same data.
+
+==================================================
+
+

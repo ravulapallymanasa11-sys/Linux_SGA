@@ -1,0 +1,69 @@
+Linux Environment Verification Report
+
+Date: 03-07-2026
+
+--------------------------------------------------
+
+Command: whoami
+
+Purpose:
+Displays the current logged-in user.
+
+Observation:
+The command displayed my username as ADMIN. It confirms the currently active user account in the Linux environment.
+
+--------------------------------------------------
+
+Command: groups
+
+Purpose:
+Displays the groups associated with the current user.
+
+Observation:
+The command displayed the user's group information. Git Bash showed a group ID instead of a group name, which is expected on some Windows systems.
+
+--------------------------------------------------
+
+Command: echo $SHELL
+
+Purpose:
+Displays the current shell.
+
+Observation:
+The output showed /usr/bin/bash, indicating that Git Bash is using the Bash shell.
+
+--------------------------------------------------
+
+Command: pwd
+
+Purpose:
+Displays the current working directory.
+
+Observation:
+The command displayed the full path of the current directory where the assignment files are stored.
+
+--------------------------------------------------
+
+Command: ls -la
+
+Purpose:
+Lists all files and directories including hidden files.
+
+Observation:
+The command displayed directory contents along with permissions, owner, links, size, and timestamps.
+
+--------------------------------------------------
+
+Command: ping google.com
+
+Purpose:
+Verifies network connectivity.
+
+Observation:
+The system successfully received replies from Google's server with 0% packet loss, confirming that the internet connection is working properly.
+
+--------------------------------------------------
+
+Summary
+
+The Linux environment was successfully verified. The username, user groups, shell, current directory, workspace contents, and network connectivity were checked successfully using Linux commands.
